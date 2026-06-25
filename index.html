@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reaction Time Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- MAIN MENU -->
+  <div class="main-menu" id="main-menu">
+    <h1>Reaction Test</h1>
+    <p>Test your reaction time by pressing anywhere on the screen when the background goes from red to green, good luck!</p>
+    <button type="button" class="start-btn" id="start-btn">Start Game</button>
+  </div>
+
+  <!-- GAME -->
+  <div class="ready hidden" id="ready-menu">
+    <p>Get ready!</p>
+    <p>Starting in <span id="countdown">3</span></p>
+  </div>
+
+  <div class="game hidden" id="game-menu">
+    <div class="go"></div>
+    <div class="early-div" id="too-early"></div>
+  </div>
+
+  <div class="early-div" id="try-again-div">
+    <button type="button" class="tryAgain-btn" id="cool-btn">Try again</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
